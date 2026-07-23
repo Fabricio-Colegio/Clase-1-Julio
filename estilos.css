@@ -1,0 +1,27 @@
+/* ============================================================
+   estilos.css
+   Este es TU archivo. Anda completándolo a medida que avanzás
+   por la página. Guardalo y recargá el navegador (F5) después
+   de cada cambio para ver el resultado.
+   ============================================================ */
+
+/* Paso 0: probá esto primero para confirmar que estás conectado */
+
+/* Nivel 1: selectores de etiqueta (h2 y p) */
+
+/* Nivel 2: selector de clase (.destacado) */
+
+/* Nivel 3: el desafío de especificidad (p y .aviso) */
+h2 { color: red }
+p { color: blue }
+
+body {
+  background-color: #f0f0f0;
+}
+
+ .destacado {
+  background-color: cyan;
+}
+
+p { color: pink; }
+.aviso { color: gold; }
